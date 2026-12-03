@@ -6,8 +6,8 @@ Code and results for the two case studies in
 > Limits of Human Comparisons.** In *Proceedings of the AAAI Conference on
 > Artificial Intelligence* (AAAI-27, Special Track on AI Alignment), 2027.
 >
-> [Paper](#) · [Extended version with appendices (arXiv)](https://arxiv.org/abs/XXXX.XXXXX)
-<!-- TODO: fill in the proceedings and arXiv links once they are live. -->
+> [Paper](#) · [Extended version with appendices (arXiv)](https://arxiv.org/abs/2607.04590)
+<!-- TODO: fill in the proceedings link once it is live. -->
 
 Both case studies are analyses of existing public datasets. There is no
 training, no GPU, and no model: every result is a statistic of human
