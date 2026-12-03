@@ -1,0 +1,10 @@
+# The raw datasets are fetched by scripts/download_data.py, not tracked here.
+data/*.csv
+data/*.part
+
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Outlined copies made by `make aaai-figures`.
+figures/aaai/

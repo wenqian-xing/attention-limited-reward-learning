@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Attention-Limited Reward Learning: code for the case studies"
+authors:
+  - family-names: Xing
+    given-names: Wenqian
+    affiliation: Stanford University
+license: MIT
+repository-code: "https://github.com/wenqian-xing/attention-limited-reward-learning"
+preferred-citation:
+  type: conference-paper
+  title: "Attention-Limited Reward Learning: Information-Theoretic Limits of Human Comparisons"
+  authors:
+    - family-names: Xing
+      given-names: Wenqian
+      affiliation: Stanford University
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI-27"
+  year: 2027

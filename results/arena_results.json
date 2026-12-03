@@ -1,0 +1,143 @@
+{
+  "dataset": {
+    "battles": 57477,
+    "models": 64,
+    "pairs": 1275,
+    "tie_fraction": 0.30901056074603755
+  },
+  "main": {
+    "n_min": 100,
+    "ties_as_half": false,
+    "models": 32,
+    "edges": 74,
+    "votes": 15001.0,
+    "cycle_df": 43,
+    "cyclic_share": 0.04223432865713087,
+    "kl_bits_per_comparison": 0.003396219352661431,
+    "eighth_law_prediction_bits": 0.0038300549959507167,
+    "eighth_law_ratio": 0.8867286125792049,
+    "deviance": 70.62710422554953,
+    "max_abs_log_odds": 1.8229484379204783,
+    "excess_deviance_bits_per_comparison": 0.0013284943090568241,
+    "chi2_p": 0.004987394920639815,
+    "boot_p_share": 0.0075,
+    "boot_p_dev": 0.007,
+    "null_share_mean": 0.025173165348171364,
+    "null_share_q95": 0.035019608568652355
+  },
+  "top_triangles": [
+    {
+      "models": [
+        "claude-2.1",
+        "gpt-4-0314",
+        "gpt-4-1106-preview"
+      ],
+      "circulation": -0.6185875805624652,
+      "z": 2.99288988285906
+    },
+    {
+      "models": [
+        "gpt-3.5-turbo-0613",
+        "gpt-3.5-turbo-1106",
+        "mixtral-8x7b-instruct-v0.1"
+      ],
+      "circulation": 0.7701461946972743,
+      "z": 2.9272899696312407
+    },
+    {
+      "models": [
+        "claude-1",
+        "gpt-4-0314",
+        "gpt-4-1106-preview"
+      ],
+      "circulation": -0.8196460947851301,
+      "z": 2.6597097563690015
+    },
+    {
+      "models": [
+        "gpt-3.5-turbo-0613",
+        "gpt-4-0613",
+        "gpt-4-1106-preview"
+      ],
+      "circulation": 0.4993368940518714,
+      "z": 2.6371576698259545
+    },
+    {
+      "models": [
+        "gemini-pro-dev-api",
+        "gpt-3.5-turbo-0613",
+        "gpt-4-1106-preview"
+      ],
+      "circulation": -0.6229708783733843,
+      "z": 2.5597765396458687
+    }
+  ],
+  "robust_nmin50_ties0": {
+    "n_min": 50,
+    "ties_as_half": false,
+    "models": 51,
+    "edges": 219,
+    "votes": 25063.0,
+    "cycle_df": 169,
+    "cyclic_share": 0.055300669275071726,
+    "kl_bits_per_comparison": 0.005988135086277062,
+    "eighth_law_prediction_bits": 0.008346670973295922,
+    "eighth_law_ratio": 0.7174279548619221,
+    "deviance": 208.0559306211865,
+    "max_abs_log_odds": 4.672828834461907,
+    "excess_deviance_bits_per_comparison": 0.001124083258677915,
+    "chi2_p": 0.021932539809740612,
+    "boot_p_share": 0.0455,
+    "boot_p_dev": 0.0105,
+    "null_share_mean": 0.04454765387351734,
+    "null_share_q95": 0.0549191741814899
+  },
+  "robust_nmin200_ties0": {
+    "n_min": 200,
+    "ties_as_half": false,
+    "models": 14,
+    "edges": 23,
+    "votes": 7908.0,
+    "cycle_df": 10,
+    "cyclic_share": 0.021628860470388755,
+    "kl_bits_per_comparison": 0.002352651537601894,
+    "eighth_law_prediction_bits": 0.0028056514425954145,
+    "eighth_law_ratio": 0.8385402056306519,
+    "deviance": 25.791685466516668,
+    "max_abs_log_odds": 1.8229484379204783,
+    "excess_deviance_bits_per_comparison": 0.0014404771313746784,
+    "chi2_p": 0.004030693045764109,
+    "boot_p_share": 0.0075,
+    "boot_p_dev": 0.006,
+    "null_share_mean": 0.008508504347407651,
+    "null_share_q95": 0.015747976722618014
+  },
+  "robust_nmin100_ties1": {
+    "n_min": 100,
+    "ties_as_half": true,
+    "models": 43,
+    "edges": 138,
+    "votes": 29462.0,
+    "cycle_df": 96,
+    "cyclic_share": 0.042075318279456625,
+    "kl_bits_per_comparison": 0.001774992916395255,
+    "eighth_law_prediction_bits": 0.0018838059893494876,
+    "eighth_law_ratio": 0.9422376435952368,
+    "deviance": 72.49604361378249,
+    "max_abs_log_odds": 1.7971214123694401,
+    "excess_deviance_bits_per_comparison": -0.0005754707983108154,
+    "boot_p_share": 0.343,
+    "boot_p_dev": 0.314,
+    "null_share_mean": 0.039907633304533646,
+    "null_share_q95": 0.05012130375694266
+  },
+  "robust_ties_fixed_edges": {
+    "models": 32,
+    "edges": 74,
+    "cyclic_share": 0.036021881129963844,
+    "boot_p_share": 0.0625,
+    "null_share_mean": 0.026778528254260976,
+    "null_share_q95": 0.03700594304524271,
+    "eighth_law_ratio": 0.9485118133543483
+  }
+}
